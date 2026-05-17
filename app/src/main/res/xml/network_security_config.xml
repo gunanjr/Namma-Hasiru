@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <domain-config cleartextTrafficPermitted="false">
+        <domain includeSubdomains="true">maps.google.com</domain>
+        <domain includeSubdomains="true">mts.googleapis.com</domain>
+        <domain includeSubdomains="true">mt.googleapis.com</domain>
+    </domain-config>
+</resources>

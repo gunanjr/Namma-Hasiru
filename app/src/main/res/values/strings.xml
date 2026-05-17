@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Namma-Hasiru</string>
+    <string name="app_tagline">Plant for Tomorrow, Track for Life</string>
+    
+    <!-- Main Activity -->
+    <string name="home">Home</string>
+    <string name="map">Tree Map</string>
+    <string name="species">Species Guide</string>
+    <string name="profile">Profile</string>
+    
+    <!-- Buttons -->
+    <string name="btn_add_plant">Add New Plant</string>
+    <string name="btn_update_status">Update Status</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="btn_save">Save</string>
+    <string name="btn_delete">Delete</string>
+    <string name="btn_take_photo">Take Photo</string>
+    <string name="btn_select_photo">Select from Gallery</string>
+    
+    <!-- Forms -->
+    <string name="hint_species_name">Species Name</string>
+    <string name="hint_location">Location</string>
+    <string name="hint_date_planted">Date Planted</string>
+    <string name="hint_soil_type">Soil Type</string>
+    <string name="hint_notes">Notes</string>
+    <string name="hint_height">Height (cm)</string>
+    <string name="hint_health_status">Health Status</string>
+    
+    <!-- Status Options -->
+    <string name="status_healthy">Healthy</string>
+    <string name="status_growing">Growing</string>
+    <string name="status_struggling">Struggling</string>
+    <string name="status_dead">Dead</string>
+    
+    <!-- Messages -->
+    <string name="msg_plant_added">Plant added successfully!</string>
+    <string name="msg_plant_updated">Plant updated successfully!</string>
+    <string name="msg_plant_deleted">Plant deleted successfully!</string>
+    <string name="msg_permission_denied">Permission denied</string>
+    <string name="msg_location_required">Enable location services</string>
+    <string name="msg_no_plants">No plants yet. Add your first plant!</string>
+    <string name="msg_village_survival">Your village has a {0}% tree survival rate</string>
+    <string name="msg_days_since_planted">Days since planted: {0}</string>
+    
+    <!-- Labels -->
+    <string name="label_total_plants">Total Plants</string>
+    <string name="label_healthy_trees">Healthy Trees</string>
+    <string name="label_survival_rate">Survival Rate</string>
+    <string name="label_recent_activity">Recent Activity</string>
+    <string name="label_best_species">Best Species</string>
+    <string name="label_planted_by">Planted by:</string>
+    <string name="label_date">Date:</string>
+    <string name="label_location">Location:</string>
+    <string name="label_status">Status:</string>
+    <string name="label_photos">Photos:</string>
+    
+    <!-- Species Guide -->
+    <string name="species_neem">Neem (Azadirachta indica)</string>
+    <string name="species_mango">Mango (Mangifera indica)</string>
+    <string name="species_coconut">Coconut (Cocos nucifera)</string>
+    <string name="species_tamarind">Tamarind (Tamarindus indica)</string>
+    <string name="species_banyan">Banyan (Ficus benghalensis)</string>
+    
+    <string name="desc_neem">Hardy tree, medicinal properties, thrives in most soil types</string>
+    <string name="desc_mango">Fruit-bearing, moderate growth, requires good drainage</string>
+    <string name="desc_coconut">Tropical species, high survival rate in coastal areas</string>
+    <string name="desc_tamarind">Drought resistant, long-lived, multiple uses</string>
+    <string name="desc_banyan">Symbol of strength, long-living, provides shade</string>
+</resources>
